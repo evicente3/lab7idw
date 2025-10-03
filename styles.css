@@ -1,0 +1,42 @@
+.encabezado1{
+color:green;
+font-size:100px    
+}
+p{
+font-family: italic;
+margin:30px;
+}
+.titulo{
+color:red;
+text-align:center;
+padding:auto;
+}
+.caja{
+    background-color: yellow;
+border:2px solid rgb(26, 1, 255);
+padding:20px;
+margin:30px;
+}
+.elementounico{
+    color:blue;
+    font-family: bold;
+border:3px solid rgb(255, 0, 0);
+padding:15px;
+margin:30px;
+}
+button{
+    background-color:green;
+    color:white;
+    border-radius:15px;
+    padding: 10px;
+}
+.contenedor{
+  background-color: gray;
+  color:white;
+  box-shadow: 10px 10px rgb(118, 222, 248);
+  border-width: 2px;
+  border-color: black;
+  border-radius: 15px;
+  padding:10px;
+  margin:10px;  
+}
